@@ -1,6 +1,6 @@
 <!--
   À ADAPTER :
-  - capitainckiwi88-glitch  → ton pseudo GitHub exact (3 fois dans les liens/stats)
+  - capitainekiwi88-glitch  → ton pseudo GitHub exact (3 fois dans les liens/stats)
   - la ligne LinkedIn en bas → ton lien
   Le dossier assets/ doit être dans le même repo que ce README.
 -->
@@ -20,13 +20,13 @@
 
 <p align="center"><img src="assets/t-stats.svg" width="100%" alt="stats github"></p>
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=capitainckiwi88-glitch&show_icons=true&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee&icon_color=7fb4e8" alt="stats GitHub">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitainckiwi88-glitch&layout=compact&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee" alt="langages les plus utilisés">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=capitainekiwi88-glitch&show_icons=true&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee&icon_color=7fb4e8" alt="stats GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitainekiwi88-glitch&layout=compact&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee" alt="langages les plus utilisés">
 </p>
 
 <p align="center"><img src="assets/t-contact.svg" width="100%" alt="contact"></p>
 <p align="center">
-  <a href="https://github.com/capitainckiwi88-glitch"><img src="https://img.shields.io/badge/GitHub-capitainckiwi88--glitch-0f1d36?style=for-the-badge&logo=github&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="GitHub"></a>
+  <a href="https://github.com/capitainekiwi88-glitch"><img src="https://img.shields.io/badge/GitHub-capitainekiwi88--glitch-0f1d36?style=for-the-badge&logo=github&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="GitHub"></a>
   <a href="[https://www.linkedin.com/in/TON-LIEN](https://www.linkedin.com/in/LinkedIn-topal-9458b9441/)"><img src="https://img.shields.io/badge/Fatih-Topal-0f1d36?style=for-the-badge&logo=linkedin&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="LinkedIn"></a>
 </p>
 
