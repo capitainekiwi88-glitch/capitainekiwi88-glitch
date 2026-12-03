@@ -1,54 +1,33 @@
-<!-- Remplace USERNAME par ton pseudo GitHub et PRENOM par ton prénom -->
+<!--
+  À ADAPTER :
+  - capitainckiwi88-glitch  → ton pseudo GitHub exact (3 fois dans les liens/stats)
+  - la ligne LinkedIn en bas → ton lien
+  Le dossier assets/ doit être dans le même repo que ce README.
+-->
 
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Fatih Topal, étudiant en développement full stack, devant le Mont Fuji enneigé">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4b5563&height=200&section=header&text=Salut%2C%20moi%20c'est%20PRENOM&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%C3%89tudiant%C2%B7e%20%C2%B7%20Toujours%20en%20train%20d'apprendre&descAlignY=58&descSize=16" alt="banniere" width="100%"/>
+<p align="center"><img src="assets/t-about.svg" width="100%" alt="à propos"></p>
+<p align="center"><img src="assets/about.svg" width="100%" alt="Étudiant en 3e année de BUT Informatique à l'IUT de Metz. Recherche un stage de 4 mois dès le 22 février 2027, Metz et environs."></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B949E&center=true&vCenter=true&width=520&height=40&lines=J'apprends+%C3%A0+coder+un+peu+chaque+jour;Je+construis+des+petits+projets;Je+suis+curieux%C2%B7se+de+tout;Ouvert%C2%B7e+aux+collaborations+%F0%9F%91%8B" alt="texte anime"/>
+<p align="center"><img src="assets/t-stack.svg" width="100%" alt="stack"></p>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="JavaScript, TypeScript, PHP, Python, C, SQL, NoSQL, Svelte, React Native, Flutter, Laravel, Git, API, VM, bases de données"></p>
 
-</div>
+<p align="center"><img src="assets/t-projects.svg" width="100%" alt="projets"></p>
+<p align="center"><img src="assets/projects.svg" width="100%" alt="Mobile Data Terminal (Svelte, TypeScript) et app mobile React Native pour Design Plâtre"></p>
 
-<br/>
+<p align="center"><img src="assets/t-stats.svg" width="100%" alt="stats github"></p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=capitainckiwi88-glitch&show_icons=true&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee&icon_color=7fb4e8" alt="stats GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitainckiwi88-glitch&layout=compact&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee" alt="langages les plus utilisés">
+</p>
 
-## À propos
+<p align="center"><img src="assets/t-contact.svg" width="100%" alt="contact"></p>
+<p align="center">
+  <a href="https://github.com/capitainckiwi88-glitch"><img src="https://img.shields.io/badge/GitHub-capitainckiwi88--glitch-0f1d36?style=for-the-badge&logo=github&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/TON-LIEN"><img src="https://img.shields.io/badge/LinkedIn-à_compléter-0f1d36?style=for-the-badge&logo=linkedin&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="LinkedIn"></a>
+</p>
 
-- 🎓 Étudiant·e en **[ta formation / ton école]**
-- 🌱 J'apprends en ce moment : **[techno 1]**, **[techno 2]**
-- 🔭 Je travaille sur : **[ton projet du moment]**
-- 💬 Demande-moi des infos sur : **[un sujet qui te plaît]**
-- ⚡ Fun fact : [une petite phrase sur toi]
-
-<br/>
-
-## Technos
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=light">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" alt="technos"/>
-</picture>
-
-</div>
-
-<br/>
-
-## Stats GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e" alt="langages"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub>Merci d'être passé·e par là ✨</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4b5563,100:0d1117&height=90&section=footer" width="100%" alt="footer"/>
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Merci d'être passé·e par ici"></p>

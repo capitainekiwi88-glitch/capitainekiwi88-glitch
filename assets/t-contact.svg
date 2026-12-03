@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 46" width="840" height="46" role="img" aria-label="contact">
+<defs><linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a5d94"/><stop offset="1" stop-color="#3a5d94" stop-opacity="0"/></linearGradient>
+<style>.s{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}@keyframes fall{to{transform:translate(var(--dx),var(--h))}}</style></defs>
+<rect width="840" height="46" rx="12" fill="#0f1d36"/>
+<path d="M20 34 L32 13 L39 24 L45 16 L58 34Z" fill="#1f3a66"/><path d="M32 13 L27.5 21 L30.5 20 L32.5 23 L35 20 L37 21Z" fill="#eaf3ff"/>
+<circle class="s" cx="50" cy="4" r="1.4" fill="#fff" style="--dx:6px;--h:30px;animation-duration:5s"/>
+<text x="76" y="30" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="2.4" fill="#d4e3f8">CONTACT</text>
+<rect x="178" y="22.5" width="516" height="1.5" fill="url(#ln)"/>
+<text x="816" y="29" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#4d6a96">05</text>
+</svg>
