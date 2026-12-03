@@ -26,8 +26,7 @@
 
 <p align="center"><img src="assets/t-contact.svg" width="100%" alt="contact"></p>
 <p align="center">
-  <a href="https://github.com/capitainekiwi88-glitch"><img src="https://img.shields.io/badge/GitHub-capitainekiwi88--glitch-0f1d36?style=for-the-badge&logo=github&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="GitHub"></a>
-  <a href="[https://www.linkedin.com/in/TON-LIEN](https://www.linkedin.com/in/LinkedIn-topal-9458b9441/)"><img src="https://img.shields.io/badge/LinkedIn-Fatih-0f1d36?style=for-the-badge&logo=linkedin&logoColor=9fd0ff&labelColor=0f1d36&color=1f3a66" alt="LinkedIn"></a>
+  <img src="assets/github-metrics.svg" width="100%" alt="Stats et langages GitHub">
 </p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Merci d'être passé·e par ici"></p>
