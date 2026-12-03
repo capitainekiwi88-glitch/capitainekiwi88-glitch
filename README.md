@@ -21,8 +21,8 @@
 <p align="center"><img src="assets/t-stats.svg" width="100%" alt="stats github"></p>
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=capitainekiwi88-glitch&show_icons=true&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee&icon_color=7fb4e8" alt="stats GitHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitainekiwi88-glitch&layout=compact&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee" alt="langages les plus utilisés">
+  <img width="49%" src="https://github-readme-stats-bay-five-72.vercel.app/api?username=capitainekiwi88-glitch&show_icons=true&count_private=true&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee&icon_color=7fb4e8" alt="stats GitHub">
+  <img width="49%" src="https://github-readme-stats-bay-five-72.vercel.app/api/top-langs/?username=capitainekiwi88-glitch&layout=compact&hide_border=false&border_color=1f3a66&border_radius=14&bg_color=0f1d36&title_color=9fd0ff&text_color=c9d8ee" alt="langages les plus utilisés">
 </p>
 
 <p align="center"><img src="assets/t-contact.svg" width="100%" alt="contact"></p>
