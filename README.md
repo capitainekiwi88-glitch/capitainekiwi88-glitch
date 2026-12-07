@@ -27,3 +27,4 @@
 </p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Merci d'être passé·e par ici"></p>
+ 
